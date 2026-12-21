@@ -5,7 +5,7 @@
   "hotspots": [
     {
       "id": "shiba-in-a-chef-hat",
-      "name": "Shiba in a Chef Hat",
+      "name": "Fox in a Chef Hat",
       "icon": "scene_shiba-in-a-chef-hat",
       "points": [
         [
@@ -76,7 +76,7 @@
     },
     {
       "id": "cat-with-a-slime-on-its-head",
-      "name": "Cat with a Slime on Its Head",
+      "name": "Fox with a Slime on Its Head",
       "icon": "scene_cat-with-a-slime-on-its-head",
       "points": [
         [
@@ -218,7 +218,7 @@
     },
     {
       "id": "blue-cat-by-the-sea",
-      "name": "Blue Cat by the Sea",
+      "name": "Blue Fox by the Sea",
       "icon": "scene_blue-cat-by-the-sea",
       "points": [
         [
@@ -289,7 +289,7 @@
     },
     {
       "id": "black-cat",
-      "name": "Black Cat",
+      "name": "Black Fox",
       "icon": "scene_black-cat",
       "points": [
         [
@@ -360,7 +360,7 @@
     },
     {
       "id": "cat-with-a-red-bow",
-      "name": "Cat with a Red Bow",
+      "name": "Fox with a Red Bow",
       "icon": "scene_cat-with-a-red-bow",
       "points": [
         [
@@ -431,7 +431,7 @@
     },
     {
       "id": "crying-blue-cat",
-      "name": "Crying Blue Cat",
+      "name": "Crying Blue Fox",
       "icon": "scene_crying-blue-cat",
       "points": [
         [
@@ -502,7 +502,7 @@
     },
     {
       "id": "cat-with-a-game-controller",
-      "name": "Cat with a Game Controller",
+      "name": "Fox with a Game Controller",
       "icon": "scene_cat-with-a-game-controller",
       "points": [
         [
@@ -573,7 +573,7 @@
     },
     {
       "id": "shiba-with-a-banana",
-      "name": "Shiba with a Banana",
+      "name": "Fox with a Banana",
       "icon": "scene_shiba-with-a-banana",
       "points": [
         [
@@ -786,7 +786,7 @@
     },
     {
       "id": "shiba-tucked-into-bed",
-      "name": "Shiba Tucked into Bed",
+      "name": "Fox Tucked into Bed",
       "icon": "scene_shiba-tucked-into-bed",
       "points": [
         [
@@ -857,7 +857,7 @@
     },
     {
       "id": "cat-with-a-jar",
-      "name": "Cat with a Jar",
+      "name": "Fox with a Jar",
       "icon": "scene_cat-with-a-jar",
       "points": [
         [
@@ -928,7 +928,7 @@
     },
     {
       "id": "green-cat-with-a-headband",
-      "name": "Green Cat with a Headband",
+      "name": "Green Fox with a Headband",
       "icon": "scene_green-cat-with-a-headband",
       "points": [
         [
@@ -1141,7 +1141,7 @@
     },
     {
       "id": "shiba-with-a-forehead-mark",
-      "name": "Shiba with a Forehead Mark",
+      "name": "Fox with a Forehead Mark",
       "icon": "scene_shiba-with-a-forehead-mark",
       "points": [
         [
@@ -1212,7 +1212,7 @@
     },
     {
       "id": "cat-with-bunny-ears",
-      "name": "Cat with Bunny Ears",
+      "name": "Fox with Bunny Ears",
       "icon": "scene_cat-with-bunny-ears",
       "points": [
         [
@@ -1283,7 +1283,7 @@
     },
     {
       "id": "calico-cat-with-a-coconut-drink",
-      "name": "Calico Cat with a Coconut Drink",
+      "name": "Calico Fox with a Coconut Drink",
       "icon": "scene_calico-cat-with-a-coconut-drink",
       "points": [
         [
@@ -1354,7 +1354,7 @@
     },
     {
       "id": "cat-with-headphones",
-      "name": "Cat with Headphones",
+      "name": "Fox with Headphones",
       "icon": "scene_cat-with-headphones",
       "points": [
         [
@@ -1425,7 +1425,7 @@
     },
     {
       "id": "angel-cat-with-a-halo",
-      "name": "Angel Cat with a Halo",
+      "name": "Angel Fox with a Halo",
       "icon": "scene_angel-cat-with-a-halo",
       "points": [
         [
@@ -1496,7 +1496,7 @@
     },
     {
       "id": "maid-cat",
-      "name": "Maid Cat",
+      "name": "Maid Fox",
       "icon": "scene_maid-cat",
       "points": [
         [
@@ -1567,7 +1567,7 @@
     },
     {
       "id": "green-cats",
-      "name": "Green Cats",
+      "name": "Green Foxes",
       "icon": "scene_green-cats",
       "points": [
         [
