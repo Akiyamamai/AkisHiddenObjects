@@ -24,6 +24,7 @@
     30
    ],
    "icon": "scene_ohmyharuki",
+   "foodIcon": "scene_food_ohmyharuki",
    "steps": 1323
   },
   {
@@ -47,6 +48,7 @@
     30
    ],
    "icon": "scene_nabdulew",
+   "foodIcon": "scene_food_nabdulew",
    "steps": 1064
   },
   {
@@ -70,6 +72,7 @@
     38
    ],
    "icon": "scene_starhealer24",
+   "foodIcon": "scene_food_starhealer24",
    "steps": 1364
   },
   {
@@ -93,6 +96,7 @@
     42
    ],
    "icon": "scene_mrkoffing3",
+   "foodIcon": "scene_food_mrkoffing3",
    "steps": 1455
   },
   {
@@ -116,6 +120,7 @@
     44
    ],
    "icon": "scene_ngnlyaya",
+   "foodIcon": "scene_food_ngnlyaya",
    "steps": 837
   },
   {
@@ -139,6 +144,7 @@
     42
    ],
    "icon": "scene_meeelicious",
+   "foodIcon": "scene_food_meeelicious",
    "steps": 1572
   },
   {
@@ -162,6 +168,7 @@
     35
    ],
    "icon": "scene_miloorpepsi",
+   "foodIcon": "scene_food_miloorpepsi",
    "steps": 735
   },
   {
@@ -185,6 +192,7 @@
     24
    ],
    "icon": "scene_littleforest",
+   "foodIcon": "scene_food_littleforest",
    "steps": 513
   },
   {
@@ -208,6 +216,7 @@
     24
    ],
    "icon": "scene_alicexiv",
+   "foodIcon": "scene_food_alicexiv",
    "steps": 1006
   },
   {
@@ -231,6 +240,7 @@
     55
    ],
    "icon": "scene_tangy_tang",
+   "foodIcon": "scene_food_tangy_tang",
    "steps": 839
   }
  ]

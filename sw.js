@@ -11,11 +11,11 @@
 //   "New version available — tap to refresh"; tapping sends SKIP_WAITING, the new worker takes
 //   over, and the page reloads onto the new build. Old caches are then removed.
 
-const BUILD = '0.1.0-d3743e54c9';
+const BUILD = '0.1.0-bbe983fb48';
 const FILES = [
   "./",
-  "bundle/index-B3lc59S5.js",
-  "bundle/index-DZ7RteB1.css",
+  "bundle/index-B-Qj5H0_.css",
+  "bundle/index-Bp0c3JyD.js",
   "bundle/nunito-latin-variable-BzFMHfZw.woff2",
   "bundle/phaser-BdPmfaKR.js",
   "bundle/rolldown-runtime-WkwZ5CU-.js",
@@ -91,6 +91,16 @@ const FILES = [
   "scenes/dnd/scene.png",
   "scenes/dnd/thumb.png",
   "scenes/maze/icons/scene_alicexiv.png",
+  "scenes/maze/icons/scene_food_alicexiv.png",
+  "scenes/maze/icons/scene_food_littleforest.png",
+  "scenes/maze/icons/scene_food_meeelicious.png",
+  "scenes/maze/icons/scene_food_miloorpepsi.png",
+  "scenes/maze/icons/scene_food_mrkoffing3.png",
+  "scenes/maze/icons/scene_food_nabdulew.png",
+  "scenes/maze/icons/scene_food_ngnlyaya.png",
+  "scenes/maze/icons/scene_food_ohmyharuki.png",
+  "scenes/maze/icons/scene_food_starhealer24.png",
+  "scenes/maze/icons/scene_food_tangy_tang.png",
   "scenes/maze/icons/scene_littleforest.png",
   "scenes/maze/icons/scene_meeelicious.png",
   "scenes/maze/icons/scene_miloorpepsi.png",
