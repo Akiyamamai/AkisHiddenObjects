@@ -1,4 +1,4 @@
-// Service worker for Aki's Hidden Objects (Task 30). Keeps a copy of the whole game so it plays offline.
+// Service worker for Aki's Little Puzzles (Task 30). Keeps a copy of the whole game so it plays offline.
 //
 // This is a template: the build (offlineSupport() in vite.config.ts) fills in BUILD and FILES and
 // writes the result to dist/sw.js. It is never used by the dev server.
@@ -11,11 +11,11 @@
 //   "New version available — tap to refresh"; tapping sends SKIP_WAITING, the new worker takes
 //   over, and the page reloads onto the new build. Old caches are then removed.
 
-const BUILD = '0.1.0-b46bb9ec51';
+const BUILD = '0.1.0-d3743e54c9';
 const FILES = [
   "./",
-  "bundle/index-BSLSnmt6.js",
-  "bundle/index-BwW2U6ux.css",
+  "bundle/index-B3lc59S5.js",
+  "bundle/index-DZ7RteB1.css",
   "bundle/nunito-latin-variable-BzFMHfZw.woff2",
   "bundle/phaser-BdPmfaKR.js",
   "bundle/rolldown-runtime-WkwZ5CU-.js",
@@ -90,6 +90,28 @@ const FILES = [
   "scenes/dnd/icons/scene_zooming-ghost.png",
   "scenes/dnd/scene.png",
   "scenes/dnd/thumb.png",
+  "scenes/maze/icons/scene_alicexiv.png",
+  "scenes/maze/icons/scene_littleforest.png",
+  "scenes/maze/icons/scene_meeelicious.png",
+  "scenes/maze/icons/scene_miloorpepsi.png",
+  "scenes/maze/icons/scene_mrkoffing3.png",
+  "scenes/maze/icons/scene_nabdulew.png",
+  "scenes/maze/icons/scene_ngnlyaya.png",
+  "scenes/maze/icons/scene_ohmyharuki.png",
+  "scenes/maze/icons/scene_starhealer24.png",
+  "scenes/maze/icons/scene_tangy_tang.png",
+  "scenes/maze/maze.json",
+  "scenes/maze/scene.png",
+  "scenes/maze/thumb.png",
+  "scenes/maze/walk.png",
+  "scenes/oddone/grid1.png",
+  "scenes/oddone/grid2.png",
+  "scenes/oddone/grid3.png",
+  "scenes/oddone/grid4.png",
+  "scenes/oddone/grid5.png",
+  "scenes/oddone/grid6.png",
+  "scenes/oddone/oddone.json",
+  "scenes/oddone/thumb.png",
   "scenes/shrine/hotspots.json",
   "scenes/shrine/icons/scene_birthday-cake-slice.png",
   "scenes/shrine/icons/scene_bow-and-arrow.png",
