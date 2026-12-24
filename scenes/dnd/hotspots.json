@@ -4205,7 +4205,7 @@
     },
     {
       "id": "knight-by-the-door",
-      "name": "Knight by the Door",
+      "name": "Knight with Big Shield",
       "icon": "scene_knight-by-the-door",
       "points": [
         [
@@ -6386,7 +6386,7 @@
     },
     {
       "id": "bunny-doodle",
-      "name": "Bunny Doodle",
+      "name": "Slime Bunny",
       "icon": "scene_bunny-doodle",
       "points": [
         [

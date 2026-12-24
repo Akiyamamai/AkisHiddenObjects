@@ -25,7 +25,7 @@
    ],
    "icon": "scene_ohmyharuki",
    "foodIcon": "scene_food_ohmyharuki",
-   "steps": 1323
+   "steps": 1304
   },
   {
    "id": "nabdulew",
@@ -121,7 +121,7 @@
    ],
    "icon": "scene_ngnlyaya",
    "foodIcon": "scene_food_ngnlyaya",
-   "steps": 837
+   "steps": 835
   },
   {
    "id": "Meeelicious",
@@ -163,13 +163,13 @@
     85
    ],
    "target": [
-    1335,
-    385,
-    35
+    1330,
+    390,
+    38
    ],
    "icon": "scene_miloorpepsi",
    "foodIcon": "scene_food_miloorpepsi",
-   "steps": 735
+   "steps": 839
   },
   {
    "id": "littleforest",

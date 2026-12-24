@@ -11,7 +11,7 @@
 //   "New version available — tap to refresh"; tapping sends SKIP_WAITING, the new worker takes
 //   over, and the page reloads onto the new build. Old caches are then removed.
 
-const BUILD = '0.1.0-115e4fde61';
+const BUILD = '0.1.0-045c8ba352';
 const FILES = [
   "./",
   "bundle/index-B83v69hz.css",
