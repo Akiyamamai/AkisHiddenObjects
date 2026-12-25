@@ -415,7 +415,7 @@
     },
     {
       "id": "hooded-alchemist",
-      "name": "Hooded Alchemist",
+      "name": "Hooded Thief",
       "icon": "scene_hooded-alchemist",
       "points": [
         [
@@ -4559,7 +4559,7 @@
     },
     {
       "id": "spear-fighter",
-      "name": "Spear Fighter",
+      "name": "Jumping Archer",
       "icon": "scene_spear-fighter",
       "points": [
         [
