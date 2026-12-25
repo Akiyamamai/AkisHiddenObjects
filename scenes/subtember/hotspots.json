@@ -5,7 +5,7 @@
   "hotspots": [
     {
       "id": "shiba-in-a-chef-hat",
-      "name": "Fox in a Chef Hat",
+      "name": "Fox with Tofu",
       "icon": "scene_shiba-in-a-chef-hat",
       "points": [
         [
@@ -218,7 +218,7 @@
     },
     {
       "id": "blue-cat-by-the-sea",
-      "name": "Blue Fox by the Sea",
+      "name": "Ice Fox in Arctic",
       "icon": "scene_blue-cat-by-the-sea",
       "points": [
         [
@@ -928,7 +928,7 @@
     },
     {
       "id": "green-cat-with-a-headband",
-      "name": "Green Fox with a Headband",
+      "name": "Bob hair Fox",
       "icon": "scene_green-cat-with-a-headband",
       "points": [
         [
