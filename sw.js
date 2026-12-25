@@ -11,7 +11,7 @@
 //   "New version available — tap to refresh"; tapping sends SKIP_WAITING, the new worker takes
 //   over, and the page reloads onto the new build. Old caches are then removed.
 
-const BUILD = '0.1.0-930e5f909d';
+const BUILD = '0.1.0-9211069b8d';
 const FILES = [
   "./",
   "bundle/index--LGxzAY7.js",
@@ -61,9 +61,12 @@ const FILES = [
   "scenes/dnd/icons/scene_bowl-cut-boy-with-scroll.png",
   "scenes/dnd/icons/scene_boy-with-potion-bottles.png",
   "scenes/dnd/icons/scene_bunny-doodle.png",
+  "scenes/dnd/icons/scene_canned-spam.png",
   "scenes/dnd/icons/scene_cat-and-dog.png",
   "scenes/dnd/icons/scene_cat-eared-mage.png",
+  "scenes/dnd/icons/scene_cup-noodle.png",
   "scenes/dnd/icons/scene_duck-chick-with-pom-poms.png",
+  "scenes/dnd/icons/scene_flames-on-the-wall.png",
   "scenes/dnd/icons/scene_flute-player.png",
   "scenes/dnd/icons/scene_fox-hood-archer.png",
   "scenes/dnd/icons/scene_girl-in-a-pointy-hood.png",
@@ -99,6 +102,7 @@ const FILES = [
   "scenes/dnd/icons/scene_spiky-haired-hero-with-chick.png",
   "scenes/dnd/icons/scene_swordsman-with-falling-leaves.png",
   "scenes/dnd/icons/scene_swordsman-with-raised-sword.png",
+  "scenes/dnd/icons/scene_tiny-grass-plants.png",
   "scenes/dnd/icons/scene_treble-clef.png",
   "scenes/dnd/icons/scene_witch-hat-wizard.png",
   "scenes/dnd/icons/scene_zooming-ghost.png",
