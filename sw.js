@@ -11,10 +11,10 @@
 //   "New version available — tap to refresh"; tapping sends SKIP_WAITING, the new worker takes
 //   over, and the page reloads onto the new build. Old caches are then removed.
 
-const BUILD = '0.1.0-711f8db89c';
+const BUILD = '0.1.0-e8e8b6589b';
 const FILES = [
   "./",
-  "bundle/index-BaA5H4Xj.js",
+  "bundle/index-D-9KaNE3.js",
   "bundle/index-n9MzXsT5.css",
   "bundle/nunito-latin-variable-BzFMHfZw.woff2",
   "bundle/phaser-BdPmfaKR.js",
@@ -192,19 +192,29 @@ const FILES = [
   "scenes/subtember/icons/scene_cat-with-a-slime-on-its-head.png",
   "scenes/subtember/icons/scene_cat-with-bunny-ears.png",
   "scenes/subtember/icons/scene_cat-with-headphones.png",
+  "scenes/subtember/icons/scene_cherry-blossom-fox.png",
   "scenes/subtember/icons/scene_clown-with-a-balloon.png",
   "scenes/subtember/icons/scene_crying-blue-cat.png",
+  "scenes/subtember/icons/scene_fire-and-ice-fox.png",
+  "scenes/subtember/icons/scene_fox-with-a-skull-mark.png",
   "scenes/subtember/icons/scene_fox-with-a-star.png",
+  "scenes/subtember/icons/scene_fox-with-feathers.png",
   "scenes/subtember/icons/scene_fox-with-hooks.png",
+  "scenes/subtember/icons/scene_fox-with-many-tails.png",
   "scenes/subtember/icons/scene_green-cat-with-a-headband.png",
   "scenes/subtember/icons/scene_green-cats.png",
+  "scenes/subtember/icons/scene_grey-fox-on-purple.png",
   "scenes/subtember/icons/scene_maid-cat.png",
+  "scenes/subtember/icons/scene_plain-white-card-fox.png",
+  "scenes/subtember/icons/scene_purple-fox-in-the-clouds.png",
   "scenes/subtember/icons/scene_red-fox-with-a-big-sword.png",
   "scenes/subtember/icons/scene_red-fox-with-a-katana.png",
   "scenes/subtember/icons/scene_shiba-in-a-chef-hat.png",
   "scenes/subtember/icons/scene_shiba-tucked-into-bed.png",
   "scenes/subtember/icons/scene_shiba-with-a-banana.png",
   "scenes/subtember/icons/scene_shiba-with-a-forehead-mark.png",
+  "scenes/subtember/icons/scene_subtember-art-card.png",
+  "scenes/subtember/icons/scene_tongue-sticking-out-fox.png",
   "scenes/subtember/scene.png",
   "scenes/subtember/thumb.png"
 ];
