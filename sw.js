@@ -11,7 +11,7 @@
 //   "New version available — tap to refresh"; tapping sends SKIP_WAITING, the new worker takes
 //   over, and the page reloads onto the new build. Old caches are then removed.
 
-const BUILD = '0.1.0-27f68f9974';
+const BUILD = '0.1.0-ece9d23d9a';
 const FILES = [
   "./",
   "bundle/index-BAfzKW1S.js",
@@ -197,6 +197,8 @@ const FILES = [
   "scenes/shrine/thumb.png",
   "scenes/subtember/hotspots.json",
   "scenes/subtember/icons/scene_angel-cat-with-a-halo.png",
+  "scenes/subtember/icons/scene_balloon.png",
+  "scenes/subtember/icons/scene_banana-phone.png",
   "scenes/subtember/icons/scene_black-cat.png",
   "scenes/subtember/icons/scene_blue-cat-by-the-sea.png",
   "scenes/subtember/icons/scene_calico-cat-with-a-coconut-drink.png",
@@ -208,8 +210,13 @@ const FILES = [
   "scenes/subtember/icons/scene_cat-with-headphones.png",
   "scenes/subtember/icons/scene_cherry-blossom-fox.png",
   "scenes/subtember/icons/scene_clown-with-a-balloon.png",
+  "scenes/subtember/icons/scene_coconut.png",
+  "scenes/subtember/icons/scene_controller.png",
   "scenes/subtember/icons/scene_crying-blue-cat.png",
+  "scenes/subtember/icons/scene_cup-noodle.png",
+  "scenes/subtember/icons/scene_feather.png",
   "scenes/subtember/icons/scene_fire-and-ice-fox.png",
+  "scenes/subtember/icons/scene_flower.png",
   "scenes/subtember/icons/scene_fox-with-a-skull-mark.png",
   "scenes/subtember/icons/scene_fox-with-a-star.png",
   "scenes/subtember/icons/scene_fox-with-feathers.png",
@@ -219,15 +226,23 @@ const FILES = [
   "scenes/subtember/icons/scene_green-cats.png",
   "scenes/subtember/icons/scene_grey-fox-on-purple.png",
   "scenes/subtember/icons/scene_maid-cat.png",
+  "scenes/subtember/icons/scene_mucus.png",
+  "scenes/subtember/icons/scene_mystic-coin.png",
+  "scenes/subtember/icons/scene_peanut-butter-jar.png",
   "scenes/subtember/icons/scene_plain-white-card-fox.png",
   "scenes/subtember/icons/scene_purple-fox-in-the-clouds.png",
   "scenes/subtember/icons/scene_red-fox-with-a-big-sword.png",
   "scenes/subtember/icons/scene_red-fox-with-a-katana.png",
+  "scenes/subtember/icons/scene_red-ribbon.png",
   "scenes/subtember/icons/scene_shiba-in-a-chef-hat.png",
   "scenes/subtember/icons/scene_shiba-tucked-into-bed.png",
   "scenes/subtember/icons/scene_shiba-with-a-banana.png",
   "scenes/subtember/icons/scene_shiba-with-a-forehead-mark.png",
+  "scenes/subtember/icons/scene_slime.png",
+  "scenes/subtember/icons/scene_spam.png",
+  "scenes/subtember/icons/scene_star.png",
   "scenes/subtember/icons/scene_subtember-art-card.png",
+  "scenes/subtember/icons/scene_tofu.png",
   "scenes/subtember/icons/scene_tongue-sticking-out-fox.png",
   "scenes/subtember/scene.png",
   "scenes/subtember/thumb.png"
