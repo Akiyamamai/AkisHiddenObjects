@@ -11,7 +11,7 @@
 //   "New version available — tap to refresh"; tapping sends SKIP_WAITING, the new worker takes
 //   over, and the page reloads onto the new build. Old caches are then removed.
 
-const BUILD = '0.1.0-9211069b8d';
+const BUILD = '0.1.0-42ad441aa5';
 const FILES = [
   "./",
   "bundle/index--LGxzAY7.js",
@@ -87,9 +87,11 @@ const FILES = [
   "scenes/dnd/icons/scene_mage-with-orb-staff.png",
   "scenes/dnd/icons/scene_magic-book.png",
   "scenes/dnd/icons/scene_masked-ninja.png",
+  "scenes/dnd/icons/scene_milo-packet-drinks.png",
   "scenes/dnd/icons/scene_music-notes.png",
   "scenes/dnd/icons/scene_necromancer-with-skeleton.png",
   "scenes/dnd/icons/scene_penguin-summoner.png",
+  "scenes/dnd/icons/scene_pepsi-drinks.png",
   "scenes/dnd/icons/scene_ponytail-fairy.png",
   "scenes/dnd/icons/scene_ram-sticks.png",
   "scenes/dnd/icons/scene_roaring-werewolf.png",
