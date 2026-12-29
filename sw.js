@@ -11,11 +11,11 @@
 //   "New version available — tap to refresh"; tapping sends SKIP_WAITING, the new worker takes
 //   over, and the page reloads onto the new build. Old caches are then removed.
 
-const BUILD = '0.1.0-03938add47';
+const BUILD = '0.1.0-44b9b9fde7';
 const FILES = [
   "./",
-  "bundle/index-5hEhzAD9.js",
-  "bundle/index-BG38jmBi.css",
+  "bundle/index-5O7Hkg2D.js",
+  "bundle/index-COdyjL9y.css",
   "bundle/nunito-latin-variable-BzFMHfZw.woff2",
   "bundle/phaser-BdPmfaKR.js",
   "bundle/rolldown-runtime-WkwZ5CU-.js",
